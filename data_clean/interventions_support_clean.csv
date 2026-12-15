@@ -1,0 +1,501 @@
+id_intervention,id_piece,date_ouverture,date_cloture,statut,temps_resolution_h,cout_eur,flag_orpheline,flag_date_invalide,flag_temps_aberrant,flag_cout_aberrant,flag_statut_incoherent,flag_anomalie_globale
+INT-1001,P-111,2026-09-03,,Clôturé,38.2,2026.34,False,True,False,False,False,True
+INT-1002,P-122,2025-04-15,2025-04-18,Clôturé,11.5,3211.58,False,False,False,False,False,False
+INT-1003,P-123,2026-11-09,,Clôturé,47.9,6270.29,False,True,False,False,False,True
+INT-1004,P-135,2025-08-05,,En attente pièce,,8278.21,False,False,False,False,False,False
+INT-1005,P-125,2025-03-22,2025-09-04,Clôturé,63.5,5436.28,False,False,False,False,False,False
+INT-1006,P-124,2026-08-15,2026-08-22,Clôturé,34.8,628.05,False,False,False,False,False,False
+INT-1007,P-115,2025-10-24,2025-10-27,Clôturé,16.5,7398.49,False,False,False,False,False,False
+INT-1008,P-125,2025-12-10,,Clôturé,70.9,3259.87,False,True,False,False,False,True
+INT-1009,P-124,2025-12-30,2026-06-01,Clôturé,33.9,6040.02,False,False,False,False,False,False
+INT-1010,P-105,2026-09-16,2026-09-22,Clôturé,26.2,2269.69,False,False,False,False,False,False
+INT-1011,P-130,2026-01-24,,En attente pièce,,2477.07,False,False,False,False,False,False
+INT-1012,P-136,2025-08-13,,En cours,,5898.07,False,False,False,False,False,False
+INT-1013,P-104,2025-08-23,,En attente pièce,,7029.87,False,False,False,False,False,False
+INT-1014,P-121,2026-02-15,,En cours,,2458.86,False,False,False,False,False,False
+INT-1015,P-114,2026-04-08,2026-08-15,Clôturé,35.7,4368.66,False,False,False,False,False,False
+INT-1016,P-130,2025-05-27,,En attente pièce,,2435.26,False,False,False,False,False,False
+INT-1017,P-116,2026-07-29,2026-08-16,Clôturé,61.6,5072.83,False,False,False,False,False,False
+INT-1018,P-138,2026-02-13,2026-02-25,Clôturé,39.2,8479.69,False,False,False,False,False,False
+INT-1019,P-133,2026-05-21,2026-05-24,Clôturé,15.4,7354.1,False,False,False,False,False,False
+INT-1020,P-110,2026-05-10,2026-11-10,Clôturé,31.6,3732.82,False,False,False,False,False,False
+INT-1021,P-105,2026-01-30,2026-12-02,Clôturé,59.6,4111.41,False,False,False,False,False,False
+INT-1022,P-117,2026-07-21,2026-07-22,Clôturé,4.9,1195.05,False,False,False,False,False,False
+INT-1023,P-135,2025-01-10,,En cours,,6590.94,False,False,False,False,False,False
+INT-1024,P-122,2025-04-25,2025-05-05,Clôturé,40.2,3993.22,False,False,False,False,False,False
+INT-1025,P-117,2026-05-28,,Clôturé,25.7,1127.89,False,True,False,False,False,True
+INT-1026,P-120,2026-04-06,2026-06-24,Clôturé,63.9,3334.79,False,False,False,False,False,False
+INT-1027,P-111,2026-07-07,2026-07-24,Clôturé,97.2,5191.29,False,False,False,False,False,False
+INT-1028,P-132,2025-01-20,,En cours,,1172.91,False,False,False,False,False,False
+INT-1029,P-124,2025-11-11,2025-11-19,Clôturé,21.6,7493.58,False,False,False,False,False,False
+INT-1030,P-106,2025-03-29,,En attente pièce,,6288.24,False,False,False,False,False,False
+INT-1031,P-105,2026-06-30,,En cours,,6568.13,False,False,False,False,False,False
+INT-1032,P-109,2026-02-05,2026-05-20,Clôturé,55.4,4603.31,False,False,False,False,False,False
+INT-1033,P-139,2026-10-03,,Clôturé,40.3,6480.94,False,True,False,False,False,True
+INT-1034,P-113,2025-11-16,,En cours,,3541.69,False,False,False,False,False,False
+INT-1035,P-124,2026-03-25,2026-11-04,Clôturé,69.4,2295.22,False,False,False,False,False,False
+INT-1036,P-105,2025-12-13,2025-12-14,Clôturé,4.6,2148.45,False,False,False,False,False,False
+INT-1037,P-991,2025-03-14,,En cours,,6089.69,True,False,False,False,False,True
+INT-1038,P-104,2025-08-23,2025-08-26,Clôturé,17.0,7341.99,False,False,False,False,False,False
+INT-1039,P-105,2026-11-06,,Clôturé,27.8,4254.67,False,True,False,False,False,True
+INT-1040,P-135,2025-05-16,,Clôturé,85.8,2254.73,False,True,False,False,False,True
+INT-1041,P-131,2026-02-21,,En cours,,1820.88,False,False,False,False,False,False
+INT-1042,P-107,2026-03-18,2026-03-30,Clôturé,47.8,4102.95,False,False,False,False,False,False
+INT-1043,P-104,2025-11-04,,Clôturé,7.8,3049.25,False,True,False,False,False,True
+INT-1044,P-107,2025-12-09,,Clôturé,22.2,3951.06,False,True,False,False,False,True
+INT-1045,P-128,2025-07-07,2025-07-16,Clôturé,37.1,7464.51,False,False,False,False,False,False
+INT-1046,P-105,2026-03-30,2026-04-17,Clôturé,51.2,5630.2,False,False,False,False,False,False
+INT-1047,P-135,2025-01-16,2025-01-19,Clôturé,17.2,7251.74,False,False,False,False,False,False
+INT-1048,P-111,2026-02-21,2026-09-03,Clôturé,67.0,7383.37,False,False,False,False,False,False
+INT-1049,P-104,2025-06-18,,En cours,,3376.53,False,False,False,False,False,False
+INT-1050,P-125,2025-09-29,2025-10-14,Clôturé,52.5,5996.88,False,False,False,False,False,False
+INT-1051,P-136,2026-05-14,2026-05-19,Clôturé,15.8,2046.03,False,False,False,False,False,False
+INT-1052,P-104,2026-08-17,,Clôturé,48.8,2837.24,False,True,False,False,False,True
+INT-1053,P-104,2026-08-22,,En cours,,4183.51,False,False,False,False,False,False
+INT-1054,P-134,2025-11-06,,Clôturé,11.7,910.92,False,True,False,False,False,True
+INT-1055,P-112,2025-12-03,,En cours,,5159.04,False,False,True,False,True,True
+INT-1056,P-116,2026-02-18,2026-02-22,Clôturé,23.2,4949.82,False,False,False,False,False,False
+INT-1057,P-138,2026-01-09,2026-03-09,Clôturé,9.3,3708.61,False,False,False,False,False,False
+INT-1058,P-138,2026-02-08,2026-08-19,Clôturé,61.3,2401.32,False,False,False,False,False,False
+INT-1059,P-121,2025-02-09,2025-11-09,Clôturé,35.0,5791.44,False,False,False,False,False,False
+INT-1060,P-120,2026-04-14,2026-04-25,Clôturé,63.3,7969.81,False,False,False,False,False,False
+INT-1061,P-101,2026-04-15,2026-05-05,Clôturé,119.9,8467.8,False,False,False,False,False,False
+INT-1062,P-105,2026-05-07,2026-12-07,Clôturé,29.9,1342.77,False,False,False,False,False,False
+INT-1063,P-123,2025-12-03,,Clôturé,30.3,1551.41,False,True,False,False,False,True
+INT-1064,P-135,2025-06-11,2025-11-26,Clôturé,118.9,6908.57,False,False,False,False,False,False
+INT-1065,P-134,2025-09-01,,En attente pièce,,5759.87,False,False,False,False,False,False
+INT-1066,P-136,2025-03-11,2025-07-11,Clôturé,23.1,1357.9,False,False,False,False,False,False
+INT-1067,P-108,2025-04-20,2025-08-05,Clôturé,54.8,2574.49,False,False,False,False,False,False
+INT-1068,P-114,2025-12-18,,En cours,,1929.68,False,False,False,False,False,False
+INT-1069,P-117,2026-02-06,2026-06-18,Clôturé,54.1,7742.31,False,False,False,False,False,False
+INT-1070,P-104,2025-05-04,,Clôturé,75.6,,False,True,False,True,False,True
+INT-1071,P-122,2025-05-14,2025-05-23,Clôturé,27.6,3895.14,False,False,False,False,False,False
+INT-1072,P-128,2026-07-29,2026-07-30,Clôturé,2.9,8046.67,False,False,False,False,False,False
+INT-1073,P-110,2026-07-13,,En attente pièce,,547.23,False,False,False,False,False,False
+INT-1074,P-995,2026-07-20,,En cours,,1471.77,True,False,False,False,False,True
+INT-1075,P-109,2025-12-02,,Clôturé,37.8,7947.98,False,True,False,False,False,True
+INT-1076,P-103,2026-02-01,,En cours,,1983.13,False,False,False,False,False,False
+INT-1077,P-116,2025-04-16,,En cours,,3167.85,False,False,False,False,False,False
+INT-1078,P-136,2026-02-21,2026-03-13,Clôturé,102.5,7887.55,False,False,False,False,False,False
+INT-1079,P-116,2025-06-16,,En cours,,8303.7,False,False,False,False,False,False
+INT-1080,P-112,2026-02-27,,Clôturé,3.1,7877.02,False,True,False,False,False,True
+INT-1081,P-127,2025-12-09,,En cours,,2451.15,False,False,False,False,False,False
+INT-1082,P-107,2026-01-27,,En cours,,7445.38,False,False,False,False,False,False
+INT-1083,P-131,2025-08-16,2025-08-23,Clôturé,37.5,4047.5,False,False,False,False,False,False
+INT-1084,P-120,2025-08-22,2025-08-30,Clôturé,20.7,1843.32,False,False,False,False,False,False
+INT-1085,P-122,2025-10-13,2025-10-16,Clôturé,17.7,2552.78,False,False,False,False,False,False
+INT-1086,P-133,2026-02-14,2026-04-03,Clôturé,65.9,477.7,False,False,False,False,False,False
+INT-1087,P-117,2025-02-07,,En cours,,5039.87,False,False,False,False,False,False
+INT-1088,P-117,2025-09-02,,En cours,,1144.32,False,False,False,False,False,False
+INT-1089,P-128,2025-12-20,2025-12-31,Clôturé,44.3,8369.95,False,False,False,False,False,False
+INT-1090,P-108,2026-01-30,2026-02-18,Clôturé,60.1,616.19,False,False,False,False,False,False
+INT-1091,P-128,2025-02-01,,Clôturé,97.6,4692.23,False,True,False,False,False,True
+INT-1092,P-113,2026-08-01,,Clôturé,38.4,5729.96,False,True,False,False,False,True
+INT-1093,P-122,2026-01-10,2026-12-10,Clôturé,53.0,1278.16,False,False,False,False,False,False
+INT-1094,P-120,2026-04-06,2026-06-14,Clôturé,48.3,2941.01,False,False,False,False,False,False
+INT-1095,P-119,2026-07-22,,En attente pièce,,1300.12,False,False,False,False,False,False
+INT-1096,P-127,2026-01-24,2026-01-30,Clôturé,27.9,2732.84,False,False,False,False,False,False
+INT-1097,P-136,2025-01-01,2025-11-01,Clôturé,35.0,3796.58,False,False,False,False,False,False
+INT-1098,P-138,2026-09-14,2026-09-25,Clôturé,45.4,3897.82,False,False,False,False,False,False
+INT-1099,P-114,2026-08-06,,Clôturé,84.4,8168.61,False,True,False,False,False,True
+INT-1100,P-111,2025-03-28,,En attente pièce,,2591.24,False,False,False,False,False,False
+INT-1101,P-140,2025-10-12,,En attente pièce,,1020.44,False,False,False,False,False,False
+INT-1102,P-116,2025-11-14,2025-11-22,Clôturé,42.6,1465.67,False,False,False,False,False,False
+INT-1103,P-103,2025-08-09,2025-09-24,Clôturé,74.2,6590.04,False,False,False,False,False,False
+INT-1104,P-130,2026-01-03,2026-03-20,Clôturé,60.4,5994.92,False,False,False,False,False,False
+INT-1105,P-132,2026-02-14,2026-02-22,Clôturé,24.1,5922.88,False,False,False,False,False,False
+INT-1106,P-107,2026-12-03,,Clôturé,24.9,8153.22,False,True,False,False,False,True
+INT-1107,P-134,2026-04-21,2026-04-23,Clôturé,8.9,7819.13,False,False,False,False,False,False
+INT-1108,P-108,2026-04-13,2026-04-18,Clôturé,26.5,5757.52,False,False,False,False,False,False
+INT-1109,P-136,2026-02-09,2026-09-13,Clôturé,64.1,7604.26,False,False,False,False,False,False
+INT-1110,P-140,2026-01-06,2026-06-15,Clôturé,,4769.94,False,False,True,False,False,True
+INT-1111,P-994,2026-06-04,,En attente pièce,,2388.33,True,False,False,False,False,True
+INT-1112,P-116,2025-11-10,,Clôturé,71.3,2223.78,False,True,False,False,False,True
+INT-1113,P-129,2025-03-21,2025-03-31,Clôturé,33.2,3020.74,False,False,False,False,False,False
+INT-1114,P-135,2025-03-24,2025-03-29,Clôturé,15.1,3410.04,False,False,False,False,False,False
+INT-1115,P-110,2025-08-08,,En attente pièce,,779.89,False,False,False,False,False,False
+INT-1116,P-127,2025-05-12,2025-12-23,Clôturé,74.4,763.69,False,False,False,False,False,False
+INT-1117,P-127,2026-03-02,,Clôturé,110.4,411.14,False,True,False,False,False,True
+INT-1118,P-137,2026-01-25,,En cours,,4185.08,False,False,False,False,False,False
+INT-1119,P-123,2025-02-11,2025-11-15,Clôturé,71.3,8115.8,False,False,False,False,False,False
+INT-1120,P-127,2026-07-06,,Clôturé,95.4,7656.94,False,True,False,False,False,True
+INT-1121,P-132,2025-08-13,2025-08-22,Clôturé,36.2,489.45,False,False,False,False,False,False
+INT-1122,P-122,2026-02-19,2026-02-25,Clôturé,32.7,7836.22,False,False,False,False,False,False
+INT-1123,P-140,2026-01-07,2026-02-07,Clôturé,5.7,5133.12,False,False,False,False,False,False
+INT-1124,P-102,2025-03-27,2025-10-04,Clôturé,41.6,4059.01,False,False,False,False,False,False
+INT-1125,P-104,2025-09-24,,Clôturé,47.4,4001.27,False,True,False,False,False,True
+INT-1126,P-122,2026-01-24,,En cours,,2545.62,False,False,False,False,False,False
+INT-1127,P-127,2025-09-16,2025-09-19,Clôturé,12.4,6429.45,False,False,False,False,False,False
+INT-1128,P-104,2025-12-25,2026-02-01,Clôturé,38.2,6695.17,False,False,False,False,False,False
+INT-1129,P-103,2025-01-02,2025-09-02,Clôturé,25.6,418.14,False,False,False,False,False,False
+INT-1130,P-110,2025-02-09,2025-07-09,Clôturé,20.8,1193.71,False,False,False,False,False,False
+INT-1131,P-114,2026-04-22,,Clôturé,46.7,1634.26,False,True,False,False,False,True
+INT-1132,P-139,2025-04-28,,Clôturé,35.3,1141.81,False,True,False,False,False,True
+INT-1133,P-102,2025-11-16,,Clôturé,92.5,8154.93,False,True,False,False,False,True
+INT-1134,P-126,2025-07-23,2025-07-26,Clôturé,13.7,7102.22,False,False,False,False,False,False
+INT-1135,P-116,2025-04-15,2025-04-25,Clôturé,54.8,5203.4,False,False,False,False,False,False
+INT-1136,P-108,2026-03-08,2026-05-08,Clôturé,7.4,3784.12,False,False,False,False,False,False
+INT-1137,P-124,2025-12-03,,Clôturé,81.0,354.38,False,True,False,False,False,True
+INT-1138,P-127,2026-05-17,2026-05-21,Clôturé,16.1,3238.05,False,False,False,False,False,False
+INT-1139,P-130,2025-06-06,,En attente pièce,,3842.77,False,False,False,False,False,False
+INT-1140,P-134,2025-04-10,2025-10-24,Clôturé,106.6,,False,False,False,True,False,True
+INT-1141,P-131,2026-04-22,2026-06-05,Clôturé,75.5,5137.92,False,False,False,False,False,False
+INT-1142,P-121,2025-09-09,2025-12-09,Clôturé,10.4,3969.12,False,False,False,False,False,False
+INT-1143,P-130,2026-07-08,,En attente pièce,,5285.24,False,False,False,False,False,False
+INT-1144,P-125,2025-12-11,,En cours,,486.77,False,False,False,False,False,False
+INT-1145,P-121,2025-06-07,2025-07-22,Clôturé,51.9,6832.12,False,False,False,False,False,False
+INT-1146,P-122,2025-10-14,,Clôturé,99.1,2529.22,False,True,False,False,False,True
+INT-1147,P-101,2026-06-14,,En cours,,8071.52,False,False,False,False,False,False
+INT-1148,P-992,2026-02-21,2026-09-03,Clôturé,71.1,2232.67,True,False,False,False,False,True
+INT-1149,P-131,2026-05-18,,Clôturé,79.1,1017.69,False,True,False,False,False,True
+INT-1150,P-115,2026-02-19,2026-02-27,Clôturé,28.6,5047.83,False,False,False,False,False,False
+INT-1151,P-131,2026-07-21,,Clôturé,63.0,8472.21,False,True,False,False,False,True
+INT-1152,P-136,2025-05-12,,En cours,,3152.44,False,False,False,False,False,False
+INT-1153,P-130,2025-05-10,,En attente pièce,,2779.64,False,False,False,False,False,False
+INT-1154,P-115,2025-04-05,2025-11-05,Clôturé,25.2,6378.77,False,False,False,False,False,False
+INT-1155,P-112,2025-07-16,2025-07-23,Clôturé,35.6,2531.12,False,False,False,False,False,False
+INT-1156,P-138,2026-06-22,2026-12-07,Clôturé,69.8,1079.34,False,False,False,False,False,False
+INT-1157,P-113,2025-10-31,,Clôturé,30.1,2743.71,False,True,False,False,False,True
+INT-1158,P-135,2025-10-05,,En cours,,2513.07,False,False,False,False,False,False
+INT-1159,P-104,2026-07-21,,En cours,,2660.13,False,False,False,False,False,False
+INT-1160,P-109,2026-05-18,,En cours,,1096.35,False,False,False,False,False,False
+INT-1161,P-101,2026-11-08,,Clôturé,41.4,3883.87,False,True,False,False,False,True
+INT-1162,P-112,2025-02-22,2025-03-03,Clôturé,52.1,4191.27,False,False,False,False,False,False
+INT-1163,P-105,2026-02-15,2026-03-03,Clôturé,44.1,5442.93,False,False,False,False,False,False
+INT-1164,P-104,2025-05-06,,En cours,,1480.88,False,False,False,False,False,False
+INT-1165,P-137,2025-08-11,2025-11-11,Clôturé,,1227.23,False,False,True,False,False,True
+INT-1166,P-127,2026-09-13,,Clôturé,105.4,2111.92,False,True,False,False,False,True
+INT-1167,P-134,2026-01-25,2026-09-02,Clôturé,85.2,2703.16,False,False,False,False,False,False
+INT-1168,P-138,2026-03-16,2026-03-26,Clôturé,44.9,746.9,False,False,False,False,False,False
+INT-1169,P-107,2025-01-08,2025-08-08,Clôturé,24.0,919.8,False,False,False,False,False,False
+INT-1170,P-116,2025-06-27,2025-07-15,Clôturé,49.7,272.07,False,False,False,False,False,False
+INT-1171,P-129,2026-01-09,2026-09-17,Clôturé,56.3,2159.68,False,False,False,False,False,False
+INT-1172,P-119,2026-10-04,,Clôturé,14.7,7872.27,False,True,False,False,False,True
+INT-1173,P-138,2025-07-22,,Clôturé,40.6,2104.68,False,True,False,False,False,True
+INT-1174,P-110,2025-09-30,,Clôturé,13.7,1618.86,False,True,False,False,False,True
+INT-1175,P-120,2026-02-09,2026-09-21,Clôturé,108.8,3873.02,False,False,False,False,False,False
+INT-1176,P-130,2025-08-11,2025-11-21,Clôturé,75.4,4378.9,False,False,False,False,False,False
+INT-1177,P-132,2026-03-25,2026-03-28,Clôturé,13.8,7587.74,False,False,False,False,False,False
+INT-1178,P-121,2026-11-09,,Clôturé,23.3,2138.63,False,True,False,False,False,True
+INT-1179,P-137,2026-08-25,2026-08-26,Clôturé,6.0,5796.32,False,False,False,False,False,False
+INT-1180,P-118,2026-08-14,,En cours,,581.91,False,False,False,False,False,False
+INT-1181,P-112,2026-04-27,2026-05-14,Clôturé,81.3,7807.6,False,False,False,False,False,False
+INT-1182,P-112,2026-08-23,,Clôturé,66.1,4306.74,False,True,False,False,False,True
+INT-1183,P-106,2026-04-27,2026-09-05,Clôturé,47.2,2898.73,False,False,False,False,False,False
+INT-1184,P-107,2025-06-14,2025-06-25,Clôturé,43.3,4337.62,False,False,False,False,False,False
+INT-1185,P-995,2025-07-02,,Clôturé,42.1,2332.29,True,True,False,False,False,True
+INT-1186,P-108,2026-02-18,2026-07-03,Clôturé,91.6,259.5,False,False,False,False,False,False
+INT-1187,P-135,2026-04-19,,En attente pièce,,3659.29,False,False,False,False,False,False
+INT-1188,P-113,2026-06-15,2026-06-27,Clôturé,56.2,4362.57,False,False,False,False,False,False
+INT-1189,P-129,2025-02-22,,En cours,,1929.36,False,False,False,False,False,False
+INT-1190,P-136,2025-05-15,2025-05-25,Clôturé,40.3,6010.56,False,False,False,False,False,False
+INT-1191,P-108,2025-01-30,,En cours,,8278.46,False,False,False,False,False,False
+INT-1192,P-139,2025-09-03,2025-09-09,Clôturé,21.5,362.81,False,False,False,False,False,False
+INT-1193,P-127,2025-06-04,,Clôturé,47.8,7781.67,False,True,False,False,False,True
+INT-1194,P-130,2025-01-05,2025-06-05,Clôturé,21.2,6161.98,False,False,False,False,False,False
+INT-1195,P-133,2025-07-10,2025-10-21,Clôturé,75.9,8337.02,False,False,False,False,False,False
+INT-1196,P-116,2026-04-13,,Clôturé,54.1,1822.54,False,True,False,False,False,True
+INT-1197,P-139,2026-05-06,2026-10-06,Clôturé,27.6,2529.04,False,False,False,False,False,False
+INT-1198,P-127,2025-12-15,2026-01-01,Clôturé,58.4,271.16,False,False,False,False,False,False
+INT-1199,P-120,2026-08-25,2026-09-13,Clôturé,113.9,4289.53,False,False,False,False,False,False
+INT-1200,P-110,2026-03-04,2026-03-31,Clôturé,75.5,2992.63,False,False,False,False,False,False
+INT-1201,P-135,2026-01-22,,En attente pièce,,4006.59,False,False,False,False,False,False
+INT-1202,P-121,2025-07-13,,En attente pièce,,8341.39,False,False,False,False,False,False
+INT-1203,P-116,2026-09-08,,En attente pièce,,3409.51,False,False,False,False,False,False
+INT-1204,P-127,2025-02-14,2025-02-25,Clôturé,56.2,6068.13,False,False,False,False,False,False
+INT-1205,P-125,2026-01-31,2026-05-02,Clôturé,21.2,555.41,False,False,False,False,False,False
+INT-1206,P-133,2026-08-28,,En attente pièce,,2988.96,False,False,False,False,False,False
+INT-1207,P-107,2026-03-27,2026-03-31,Clôturé,17.4,4019.66,False,False,False,False,False,False
+INT-1208,P-110,2026-02-24,,En attente pièce,,7435.2,False,False,False,False,False,False
+INT-1209,P-110,2025-03-18,,En attente pièce,,4123.3,False,False,False,False,False,False
+INT-1210,P-117,2025-12-13,,En cours,,,False,False,False,True,False,True
+INT-1211,P-126,2025-03-24,2025-04-04,Clôturé,60.3,7339.57,False,False,False,False,False,False
+INT-1212,P-125,2025-11-21,,Clôturé,88.9,546.17,False,True,False,False,False,True
+INT-1213,P-105,2025-08-29,,En cours,,5457.08,False,False,False,False,False,False
+INT-1214,P-119,2025-08-21,2025-08-24,Clôturé,12.1,1062.16,False,False,False,False,False,False
+INT-1215,P-107,2026-03-31,2026-06-04,Clôturé,29.6,7703.25,False,False,False,False,False,False
+INT-1216,P-103,2025-11-29,,Clôturé,7.1,3342.44,False,True,False,False,False,True
+INT-1217,P-110,2025-08-09,,En attente pièce,,4632.12,False,False,False,False,False,False
+INT-1218,P-137,2025-04-07,2025-10-07,Clôturé,18.7,5278.31,False,False,False,False,False,False
+INT-1219,P-125,2026-09-27,,Clôturé,33.9,5061.05,False,True,False,False,False,True
+INT-1220,P-115,2026-04-18,2026-04-27,Clôturé,,5751.44,False,False,True,False,False,True
+INT-1221,P-130,2025-10-22,,Clôturé,55.0,3894.27,False,True,False,False,False,True
+INT-1222,P-995,2025-03-11,,En attente pièce,,5521.24,True,False,False,False,False,True
+INT-1223,P-128,2025-09-14,2025-09-29,Clôturé,81.9,1893.54,False,False,False,False,False,False
+INT-1224,P-125,2026-10-05,,Clôturé,13.3,4968.36,False,True,False,False,False,True
+INT-1225,P-137,2025-10-30,,En cours,,8439.71,False,False,False,False,False,False
+INT-1226,P-119,2025-01-23,2025-05-02,Clôturé,45.0,4918.91,False,False,False,False,False,False
+INT-1227,P-104,2026-09-13,2026-09-29,Clôturé,86.6,7699.21,False,False,False,False,False,False
+INT-1228,P-115,2026-09-14,2026-09-26,Clôturé,39.2,1818.59,False,False,False,False,False,False
+INT-1229,P-117,2025-05-21,2025-05-25,Clôturé,22.6,5582.31,False,False,False,False,False,False
+INT-1230,P-120,2026-03-28,2026-03-30,Clôturé,9.1,6291.97,False,False,False,False,False,False
+INT-1231,P-106,2025-10-30,,En cours,,2945.43,False,False,False,False,False,False
+INT-1232,P-127,2025-06-29,,En cours,,1906.56,False,False,False,False,False,False
+INT-1233,P-135,2026-10-01,,En cours,,4629.53,False,False,False,False,False,False
+INT-1234,P-118,2025-06-18,,En attente pièce,,2370.0,False,False,False,False,False,False
+INT-1235,P-131,2025-10-30,,Clôturé,58.5,4113.73,False,True,False,False,False,True
+INT-1236,P-105,2025-05-25,,Clôturé,44.1,6224.79,False,True,False,False,False,True
+INT-1237,P-126,2026-07-25,,En cours,,3267.64,False,False,False,False,False,False
+INT-1238,P-126,2025-01-15,2025-01-24,Clôturé,39.4,4001.98,False,False,False,False,False,False
+INT-1239,P-117,2026-08-22,,Clôturé,69.9,8007.41,False,True,False,False,False,True
+INT-1240,P-107,2025-08-28,,En cours,,4139.68,False,False,False,False,False,False
+INT-1241,P-140,2026-07-29,,En cours,,2956.05,False,False,False,False,False,False
+INT-1242,P-140,2025-08-15,2025-08-18,Clôturé,14.2,4080.21,False,False,False,False,False,False
+INT-1243,P-120,2026-02-23,2026-02-27,Clôturé,12.0,8056.66,False,False,False,False,False,False
+INT-1244,P-120,2026-05-20,2026-05-24,Clôturé,11.4,7569.89,False,False,False,False,False,False
+INT-1245,P-109,2026-02-02,2026-02-17,Clôturé,57.0,8082.39,False,False,False,False,False,False
+INT-1246,P-135,2026-06-03,,Clôturé,96.9,1524.81,False,True,False,False,False,True
+INT-1247,P-127,2025-12-04,,Clôturé,74.5,7997.19,False,True,False,False,False,True
+INT-1248,P-118,2025-03-02,,Clôturé,39.1,3918.74,False,True,False,False,False,True
+INT-1249,P-116,2026-07-01,2026-11-01,Clôturé,23.7,3280.51,False,False,False,False,False,False
+INT-1250,P-123,2025-04-03,,Clôturé,45.1,8237.71,False,True,False,False,False,True
+INT-1251,P-130,2025-04-04,2025-11-04,Clôturé,33.2,5176.45,False,False,False,False,False,False
+INT-1252,P-102,2025-02-21,2025-04-03,Clôturé,36.9,1288.87,False,False,False,False,False,False
+INT-1253,P-137,2025-07-30,,En cours,,816.03,False,False,False,False,False,False
+INT-1254,P-136,2025-01-08,2025-08-20,Clôturé,61.9,7424.99,False,False,False,False,False,False
+INT-1255,P-122,2025-01-06,2025-06-21,Clôturé,50.2,7331.85,False,False,False,False,False,False
+INT-1256,P-110,2025-05-14,,Clôturé,60.8,1689.6,False,True,False,False,False,True
+INT-1257,P-102,2025-05-15,,En cours,,372.6,False,False,False,False,False,False
+INT-1258,P-116,2026-08-26,,Clôturé,28.1,2439.28,False,True,False,False,False,True
+INT-1259,P-994,2026-06-23,2026-06-27,Clôturé,20.4,4179.03,True,False,False,False,False,True
+INT-1260,P-124,2026-10-06,,Clôturé,54.8,4406.67,False,True,False,False,False,True
+INT-1261,P-140,2025-02-14,2025-03-03,Clôturé,60.4,5557.56,False,False,False,False,False,False
+INT-1262,P-102,2025-04-03,,Clôturé,87.4,3766.76,False,True,False,False,False,True
+INT-1263,P-107,2026-05-18,,Clôturé,41.4,916.52,False,True,False,False,False,True
+INT-1264,P-139,2025-06-01,,Clôturé,8.8,5400.62,False,True,False,False,False,True
+INT-1265,P-138,2026-07-16,2026-07-27,Clôturé,42.2,5178.48,False,False,False,False,False,False
+INT-1266,P-119,2026-10-04,,En attente pièce,,4420.8,False,False,False,False,False,False
+INT-1267,P-128,2025-12-04,,Clôturé,21.9,5620.06,False,True,False,False,False,True
+INT-1268,P-136,2025-09-08,,Clôturé,57.1,2135.07,False,True,False,False,False,True
+INT-1269,P-122,2026-10-04,,En cours,,3539.52,False,False,False,False,False,False
+INT-1270,P-107,2025-11-17,2025-12-01,Clôturé,50.3,2352.84,False,False,False,False,False,False
+INT-1271,P-110,2026-01-05,2026-04-05,Clôturé,8.5,954.26,False,False,False,False,False,False
+INT-1272,P-128,2025-09-04,,Clôturé,64.1,4840.06,False,True,False,False,False,True
+INT-1273,P-138,2026-07-30,2026-08-17,Clôturé,65.8,1258.41,False,False,False,False,False,False
+INT-1274,P-123,2026-10-03,,En attente pièce,,7411.76,False,False,False,False,False,False
+INT-1275,P-104,2025-10-22,,En cours,,5203.38,False,False,True,False,True,True
+INT-1276,P-123,2025-04-17,2025-06-05,Clôturé,81.2,1526.52,False,False,False,False,False,False
+INT-1277,P-131,2025-08-18,2025-08-22,Clôturé,14.9,4839.19,False,False,False,False,False,False
+INT-1278,P-108,2025-10-13,,Clôturé,62.5,3790.18,False,True,False,False,False,True
+INT-1279,P-136,2026-09-29,2026-10-19,Clôturé,97.2,4843.1,False,False,False,False,False,False
+INT-1280,P-139,2025-01-10,2025-09-28,Clôturé,3.1,,False,False,False,True,False,True
+INT-1281,P-120,2025-12-14,2025-12-26,Clôturé,30.3,7426.37,False,False,False,False,False,False
+INT-1282,P-137,2026-02-15,2026-02-18,Clôturé,9.0,5473.67,False,False,False,False,False,False
+INT-1283,P-102,2025-04-04,2025-04-21,Clôturé,55.3,3713.62,False,False,False,False,False,False
+INT-1284,P-122,2025-11-06,,Clôturé,43.1,2926.16,False,True,False,False,False,True
+INT-1285,P-137,2026-03-09,,En attente pièce,,950.9,False,False,False,False,False,False
+INT-1286,P-104,2025-09-06,,Clôturé,30.8,660.54,False,True,False,False,False,True
+INT-1287,P-106,2025-06-10,2025-10-21,Clôturé,72.3,4256.71,False,False,False,False,False,False
+INT-1288,P-129,2026-03-01,2026-10-03,Clôturé,29.3,4476.86,False,False,False,False,False,False
+INT-1289,P-123,2026-03-17,2026-03-21,Clôturé,14.0,5847.51,False,False,False,False,False,False
+INT-1290,P-132,2026-06-24,,Clôturé,26.6,3510.92,False,True,False,False,False,True
+INT-1291,P-139,2025-02-26,2025-02-27,Clôturé,3.2,8048.92,False,False,False,False,False,False
+INT-1292,P-109,2025-09-19,,En cours,,2637.94,False,False,False,False,False,False
+INT-1293,P-108,2025-08-01,,Clôturé,81.8,1699.48,False,True,False,False,False,True
+INT-1294,P-125,2026-06-30,2026-08-07,Clôturé,34.0,7125.17,False,False,False,False,False,False
+INT-1295,P-123,2025-03-15,2025-03-28,Clôturé,71.7,598.99,False,False,False,False,False,False
+INT-1296,P-994,2025-03-21,,Clôturé,49.7,4980.55,True,True,False,False,False,True
+INT-1297,P-127,2025-10-24,,En cours,,1200.18,False,False,False,False,False,False
+INT-1298,P-102,2025-11-29,,Clôturé,31.8,5349.53,False,True,False,False,False,True
+INT-1299,P-124,2025-01-04,2025-04-15,Clôturé,76.4,2257.36,False,False,False,False,False,False
+INT-1300,P-138,2026-02-15,2026-03-04,Clôturé,47.2,7431.83,False,False,False,False,False,False
+INT-1301,P-122,2025-08-15,2025-08-26,Clôturé,57.5,880.13,False,False,False,False,False,False
+INT-1302,P-108,2026-06-28,2026-07-15,Clôturé,54.0,6653.88,False,False,False,False,False,False
+INT-1303,P-123,2025-01-06,2025-09-06,Clôturé,22.9,2361.74,False,False,False,False,False,False
+INT-1304,P-112,2026-09-09,2026-09-14,Clôturé,25.8,5657.95,False,False,False,False,False,False
+INT-1305,P-112,2026-06-10,2026-10-22,Clôturé,66.0,4900.82,False,False,False,False,False,False
+INT-1306,P-138,2026-05-04,,Clôturé,90.3,8388.89,False,True,False,False,False,True
+INT-1307,P-121,2026-05-10,2026-10-16,Clôturé,33.3,813.36,False,False,False,False,False,False
+INT-1308,P-129,2026-09-10,2026-10-19,Clôturé,52.9,5129.21,False,False,False,False,False,False
+INT-1309,P-123,2026-04-06,2026-07-06,Clôturé,10.8,3978.29,False,False,False,False,False,False
+INT-1310,P-104,2026-01-13,2026-01-23,Clôturé,27.7,7380.06,False,False,False,False,False,False
+INT-1311,P-106,2026-09-22,2026-12-10,Clôturé,85.5,4067.37,False,False,False,False,False,False
+INT-1312,P-136,2025-02-12,,En cours,,3960.3,False,False,False,False,False,False
+INT-1313,P-137,2025-12-07,,Clôturé,50.8,4386.28,False,True,False,False,False,True
+INT-1314,P-104,2026-07-04,2026-11-04,Clôturé,21.4,7158.36,False,False,False,False,False,False
+INT-1315,P-106,2026-01-06,2026-06-07,Clôturé,15.8,6087.88,False,False,False,False,False,False
+INT-1316,P-129,2026-06-21,2026-08-07,Clôturé,78.8,3252.16,False,False,False,False,False,False
+INT-1317,P-119,2026-01-02,2026-02-15,Clôturé,72.9,5850.91,False,False,False,False,False,False
+INT-1318,P-104,2026-09-10,2026-10-20,Clôturé,30.0,1029.67,False,False,False,False,False,False
+INT-1319,P-125,2025-10-18,,En attente pièce,,2328.97,False,False,False,False,False,False
+INT-1320,P-139,2025-03-06,2025-05-31,Clôturé,30.6,5724.8,False,False,False,False,False,False
+INT-1321,P-123,2025-11-14,2025-11-27,Clôturé,38.4,6097.88,False,False,False,False,False,False
+INT-1322,P-106,2025-11-14,,Clôturé,68.7,6781.21,False,True,False,False,False,True
+INT-1323,P-109,2026-06-24,2026-06-27,Clôturé,14.3,3743.1,False,False,False,False,False,False
+INT-1324,P-124,2025-01-19,2025-01-31,Clôturé,43.0,8097.15,False,False,False,False,False,False
+INT-1325,P-122,2026-05-13,,En attente pièce,,1834.04,False,False,False,False,False,False
+INT-1326,P-109,2025-08-06,2025-11-06,Clôturé,10.6,6751.99,False,False,False,False,False,False
+INT-1327,P-133,2026-07-07,,En attente pièce,,7139.74,False,False,False,False,False,False
+INT-1328,P-134,2025-08-02,,En attente pièce,,5710.92,False,False,False,False,False,False
+INT-1329,P-140,2025-05-15,,Clôturé,76.4,1588.54,False,True,False,False,False,True
+INT-1330,P-140,2025-06-19,2025-07-04,Clôturé,,3255.47,False,False,True,False,False,True
+INT-1331,P-116,2026-03-31,2026-04-20,Clôturé,69.9,6425.43,False,False,False,False,False,False
+INT-1332,P-129,2025-08-28,2025-09-15,Clôturé,60.1,8216.17,False,False,False,False,False,False
+INT-1333,P-992,2026-12-01,,Clôturé,113.0,4058.86,True,True,False,False,False,True
+INT-1334,P-119,2026-01-27,2026-02-13,Clôturé,73.9,8221.71,False,False,False,False,False,False
+INT-1335,P-113,2026-12-09,,Clôturé,27.8,680.48,False,True,False,False,False,True
+INT-1336,P-131,2026-01-16,2026-03-02,Clôturé,103.9,6119.06,False,False,False,False,False,False
+INT-1337,P-134,2025-08-05,,En cours,,2601.77,False,False,False,False,False,False
+INT-1338,P-111,2025-07-10,2025-10-22,Clôturé,85.0,1465.63,False,False,False,False,False,False
+INT-1339,P-128,2025-04-04,,En cours,,8057.91,False,False,False,False,False,False
+INT-1340,P-115,2026-07-04,,Clôturé,69.1,3672.9,False,True,False,False,False,True
+INT-1341,P-126,2026-05-30,2026-11-06,Clôturé,39.9,8454.83,False,False,False,False,False,False
+INT-1342,P-124,2025-08-18,2025-08-19,Clôturé,3.6,1067.44,False,False,False,False,False,False
+INT-1343,P-122,2025-05-30,,Clôturé,13.2,7818.52,False,True,False,False,False,True
+INT-1344,P-131,2025-05-23,,En cours,,6510.44,False,False,False,False,False,False
+INT-1345,P-131,2026-05-04,,Clôturé,50.4,903.61,False,True,False,False,False,True
+INT-1346,P-117,2025-09-08,,En cours,,7138.45,False,False,False,False,False,False
+INT-1347,P-136,2026-09-16,,Clôturé,67.7,6653.42,False,True,False,False,False,True
+INT-1348,P-116,2025-11-05,,Clôturé,10.7,3713.56,False,True,False,False,False,True
+INT-1349,P-140,2026-04-14,,En cours,,768.16,False,False,False,False,False,False
+INT-1350,P-132,2026-04-09,,En cours,,,False,False,False,True,False,True
+INT-1351,P-133,2026-12-08,,En attente pièce,,2245.99,False,False,False,False,False,False
+INT-1352,P-110,2025-10-26,,Clôturé,35.1,3160.73,False,True,False,False,False,True
+INT-1353,P-137,2026-03-03,2026-09-03,Clôturé,29.0,956.32,False,False,False,False,False,False
+INT-1354,P-124,2025-11-03,,En cours,,8115.58,False,False,False,False,False,False
+INT-1355,P-135,2026-04-06,2026-06-21,Clôturé,75.5,3471.24,False,False,False,False,False,False
+INT-1356,P-131,2025-02-14,,En attente pièce,,5494.28,False,False,False,False,False,False
+INT-1357,P-124,2025-09-17,,En cours,,6415.36,False,False,False,False,False,False
+INT-1358,P-123,2025-11-03,,Clôturé,40.1,5671.11,False,True,False,False,False,True
+INT-1359,P-107,2026-08-19,,En cours,,6315.29,False,False,False,False,False,False
+INT-1360,P-122,2025-05-17,,En cours,,615.77,False,False,False,False,False,False
+INT-1361,P-135,2025-12-13,2025-12-19,Clôturé,32.4,5898.63,False,False,False,False,False,False
+INT-1362,P-131,2026-09-10,,En attente pièce,,1753.79,False,False,False,False,False,False
+INT-1363,P-109,2025-06-03,,Clôturé,39.4,1913.13,False,True,False,False,False,True
+INT-1364,P-113,2025-12-02,,En cours,,2853.67,False,False,False,False,False,False
+INT-1365,P-120,2026-12-06,,Clôturé,77.5,4730.0,False,True,False,False,False,True
+INT-1366,P-117,2025-07-02,,En cours,,6464.65,False,False,False,False,False,False
+INT-1367,P-113,2025-10-20,,Clôturé,66.2,644.38,False,True,False,False,False,True
+INT-1368,P-122,2025-07-10,2025-11-10,Clôturé,21.2,3854.85,False,False,False,False,False,False
+INT-1369,P-126,2026-03-27,,En attente pièce,,7630.76,False,False,False,False,False,False
+INT-1370,P-993,2025-11-07,,Clôturé,78.8,3280.61,True,True,False,False,False,True
+INT-1371,P-134,2025-01-10,2025-04-10,Clôturé,15.1,901.15,False,False,False,False,False,False
+INT-1372,P-139,2025-07-04,,En attente pièce,,4750.16,False,False,False,False,False,False
+INT-1373,P-121,2025-04-16,,En attente pièce,,910.57,False,False,False,False,False,False
+INT-1374,P-119,2025-10-11,2025-11-25,Clôturé,69.1,3765.46,False,False,False,False,False,False
+INT-1375,P-129,2025-12-26,2026-01-10,Clôturé,39.7,7427.81,False,False,False,False,False,False
+INT-1376,P-123,2026-09-22,,Clôturé,48.5,8335.23,False,True,False,False,False,True
+INT-1377,P-104,2025-03-18,2025-03-31,Clôturé,49.0,6859.04,False,False,False,False,False,False
+INT-1378,P-111,2025-01-02,2025-06-02,Clôturé,27.4,5844.23,False,False,False,False,False,False
+INT-1379,P-129,2025-05-02,2025-10-02,Clôturé,13.7,6672.75,False,False,False,False,False,False
+INT-1380,P-124,2026-06-01,,En cours,,3408.55,False,False,False,False,False,False
+INT-1381,P-137,2025-03-02,,En cours,,5242.03,False,False,False,False,False,False
+INT-1382,P-129,2026-01-15,,En cours,,3319.11,False,False,False,False,False,False
+INT-1383,P-105,2026-11-08,,Clôturé,21.8,3533.78,False,True,False,False,False,True
+INT-1384,P-118,2025-09-13,2025-09-17,Clôturé,10.4,1784.9,False,False,False,False,False,False
+INT-1385,P-134,2026-01-02,2026-02-19,Clôturé,,6643.46,False,False,True,False,False,True
+INT-1386,P-129,2025-08-08,2025-08-28,Clôturé,70.0,7810.95,False,False,False,False,False,False
+INT-1387,P-132,2025-07-24,2025-07-28,Clôturé,11.9,860.93,False,False,False,False,False,False
+INT-1388,P-112,2026-01-04,,En cours,,8477.41,False,False,False,False,False,False
+INT-1389,P-121,2025-12-22,2025-12-25,Clôturé,13.3,2645.49,False,False,False,False,False,False
+INT-1390,P-120,2025-11-06,,Clôturé,31.7,4447.23,False,True,False,False,False,True
+INT-1391,P-108,2025-07-25,2025-07-30,Clôturé,16.6,4325.68,False,False,False,False,False,False
+INT-1392,P-124,2026-07-22,,En cours,,4971.29,False,False,False,False,False,False
+INT-1393,P-130,2026-07-19,2026-07-24,Clôturé,23.2,961.28,False,False,False,False,False,False
+INT-1394,P-120,2026-12-02,,Clôturé,69.4,6595.61,False,True,False,False,False,True
+INT-1395,P-137,2025-03-17,2025-03-22,Clôturé,29.5,5549.29,False,False,False,False,False,False
+INT-1396,P-129,2026-04-23,2026-10-05,Clôturé,63.0,7493.17,False,False,False,False,False,False
+INT-1397,P-136,2026-08-25,2026-08-31,Clôturé,31.1,1314.52,False,False,False,False,False,False
+INT-1398,P-133,2025-02-26,,En cours,,7108.97,False,False,False,False,False,False
+INT-1399,P-134,2025-06-06,2025-06-16,Clôturé,30.8,2911.95,False,False,False,False,False,False
+INT-1400,P-115,2025-12-21,,Clôturé,95.7,7228.95,False,True,False,False,False,True
+INT-1401,P-117,2025-07-21,2025-08-08,Clôturé,62.3,5406.43,False,False,False,False,False,False
+INT-1402,P-140,2026-01-07,,En attente pièce,,1020.78,False,False,False,False,False,False
+INT-1403,P-111,2026-08-30,2026-09-18,Clôturé,57.8,5684.55,False,False,False,False,False,False
+INT-1404,P-139,2025-12-12,2025-12-31,Clôturé,50.2,7376.19,False,False,False,False,False,False
+INT-1405,P-106,2025-02-16,,En cours,,8075.51,False,False,False,False,False,False
+INT-1406,P-137,2025-09-29,,En attente pièce,,5621.82,False,False,False,False,False,False
+INT-1407,P-994,2026-09-25,,En attente pièce,,5521.68,True,False,False,False,False,True
+INT-1408,P-132,2026-10-05,,En cours,,4751.01,False,False,False,False,False,False
+INT-1409,P-120,2026-10-05,,Clôturé,42.5,5901.17,False,True,False,False,False,True
+INT-1410,P-120,2026-10-04,,Clôturé,14.7,1554.16,False,True,False,False,False,True
+INT-1411,P-127,2026-11-05,,En cours,,4081.65,False,False,False,False,False,False
+INT-1412,P-122,2026-09-14,2026-09-19,Clôturé,18.0,6176.49,False,False,False,False,False,False
+INT-1413,P-123,2026-02-13,2026-02-18,Clôturé,25.8,4498.59,False,False,False,False,False,False
+INT-1414,P-107,2025-11-23,,En attente pièce,,2244.34,False,False,False,False,False,False
+INT-1415,P-108,2025-01-10,2025-10-16,Clôturé,50.5,1048.7,False,False,False,False,False,False
+INT-1416,P-119,2026-01-29,2026-02-18,Clôturé,79.3,8192.16,False,False,False,False,False,False
+INT-1417,P-111,2025-02-12,2025-12-21,Clôturé,95.5,1816.13,False,False,False,False,False,False
+INT-1418,P-111,2026-05-26,2026-12-06,Clôturé,70.3,7502.37,False,False,False,False,False,False
+INT-1419,P-132,2025-01-24,2025-01-27,Clôturé,17.4,4419.92,False,False,False,False,False,False
+INT-1420,P-116,2025-08-09,2025-08-28,Clôturé,71.0,,False,False,False,True,False,True
+INT-1421,P-132,2026-04-09,2026-09-20,Clôturé,56.0,317.46,False,False,False,False,False,False
+INT-1422,P-107,2026-03-18,2026-03-23,Clôturé,27.9,6251.94,False,False,False,False,False,False
+INT-1423,P-126,2026-10-01,2026-12-01,Clôturé,7.8,4954.82,False,False,False,False,False,False
+INT-1424,P-113,2026-07-01,,Clôturé,63.2,3437.38,False,True,False,False,False,True
+INT-1425,P-129,2026-07-18,,En attente pièce,,2557.7,False,False,False,False,False,False
+INT-1426,P-140,2026-09-18,2026-09-22,Clôturé,11.8,1047.62,False,False,False,False,False,False
+INT-1427,P-124,2025-12-14,2026-01-01,Clôturé,104.2,6478.46,False,False,False,False,False,False
+INT-1428,P-113,2026-09-09,,En cours,,4450.26,False,False,False,False,False,False
+INT-1429,P-133,2025-11-02,,Clôturé,5.3,6137.13,False,True,False,False,False,True
+INT-1430,P-131,2026-06-16,,En attente pièce,,4020.16,False,False,False,False,False,False
+INT-1431,P-139,2026-12-06,,Clôturé,18.2,5307.81,False,True,False,False,False,True
+INT-1432,P-111,2026-02-07,,En attente pièce,,8422.58,False,False,False,False,False,False
+INT-1433,P-120,2026-08-31,2026-11-09,Clôturé,47.0,4455.14,False,False,False,False,False,False
+INT-1434,P-132,2026-07-31,,En cours,,2723.27,False,False,False,False,False,False
+INT-1435,P-102,2026-01-13,2026-01-24,Clôturé,53.4,8334.16,False,False,False,False,False,False
+INT-1436,P-138,2025-12-11,,En attente pièce,,6823.23,False,False,False,False,False,False
+INT-1437,P-102,2026-04-09,2026-09-20,Clôturé,54.9,5658.63,False,False,False,False,False,False
+INT-1438,P-138,2026-08-15,2026-08-23,Clôturé,40.2,5064.07,False,False,False,False,False,False
+INT-1439,P-111,2026-06-21,,En attente pièce,,5439.46,False,False,False,False,False,False
+INT-1440,P-140,2026-01-25,,Clôturé,,2248.12,False,True,True,False,False,True
+INT-1441,P-137,2025-04-23,2025-04-30,Clôturé,18.0,2837.96,False,False,False,False,False,False
+INT-1442,P-110,2026-02-27,2026-06-03,Clôturé,27.6,6643.52,False,False,False,False,False,False
+INT-1443,P-131,2025-05-03,2025-10-03,Clôturé,21.6,4877.32,False,False,False,False,False,False
+INT-1444,P-995,2026-01-21,,Clôturé,64.3,4042.22,True,True,False,False,False,True
+INT-1445,P-135,2025-12-17,2026-04-01,Clôturé,67.3,6618.92,False,False,False,False,False,False
+INT-1446,P-117,2026-09-17,,En attente pièce,,4244.49,False,False,False,False,False,False
+INT-1447,P-116,2025-10-13,2025-10-31,Clôturé,63.8,8017.26,False,False,False,False,False,False
+INT-1448,P-120,2025-10-23,2025-10-30,Clôturé,34.4,4284.28,False,False,False,False,False,False
+INT-1449,P-131,2025-12-24,,En attente pièce,,4874.02,False,False,False,False,False,False
+INT-1450,P-118,2025-10-22,,En cours,,1255.46,False,False,False,False,False,False
+INT-1451,P-135,2026-01-24,2026-06-02,Clôturé,69.7,8125.52,False,False,False,False,False,False
+INT-1452,P-110,2025-10-25,2025-10-27,Clôturé,7.0,6141.67,False,False,False,False,False,False
+INT-1453,P-123,2026-03-29,2026-07-04,Clôturé,46.0,2015.39,False,False,False,False,False,False
+INT-1454,P-135,2025-05-10,2025-10-23,Clôturé,88.9,1382.5,False,False,False,False,False,False
+INT-1455,P-140,2026-08-24,,Clôturé,26.8,5776.13,False,True,False,False,False,True
+INT-1456,P-134,2025-08-20,2025-08-28,Clôturé,21.5,3659.74,False,False,False,False,False,False
+INT-1457,P-131,2025-04-13,2025-04-18,Clôturé,12.6,4790.41,False,False,False,False,False,False
+INT-1458,P-111,2026-02-21,2026-09-03,Clôturé,66.7,1895.51,False,False,False,False,False,False
+INT-1459,P-119,2025-11-25,,En attente pièce,,2604.68,False,False,False,False,False,False
+INT-1460,P-104,2025-02-04,,En attente pièce,,5631.46,False,False,False,False,False,False
+INT-1461,P-115,2026-02-07,2026-04-07,Clôturé,11.4,1694.28,False,False,False,False,False,False
+INT-1462,P-112,2025-07-02,,Clôturé,68.4,1787.07,False,True,False,False,False,True
+INT-1463,P-119,2025-08-02,2025-09-02,Clôturé,3.5,5222.96,False,False,False,False,False,False
+INT-1464,P-122,2025-10-19,,En cours,,3998.38,False,False,False,False,False,False
+INT-1465,P-135,2026-06-21,2026-07-07,Clôturé,89.8,1357.15,False,False,False,False,False,False
+INT-1466,P-133,2026-04-25,,Clôturé,28.6,1179.34,False,True,False,False,False,True
+INT-1467,P-111,2026-04-15,,En attente pièce,,5598.35,False,False,False,False,False,False
+INT-1468,P-112,2025-01-15,,En cours,,6327.1,False,False,False,False,False,False
+INT-1469,P-119,2026-05-08,,En attente pièce,,5813.81,False,False,False,False,False,False
+INT-1470,P-113,2025-06-29,2025-07-19,Clôturé,109.9,7650.6,False,False,False,False,False,False
+INT-1471,P-128,2026-12-06,,Clôturé,30.8,5771.36,False,True,False,False,False,True
+INT-1472,P-112,2025-05-24,2025-09-06,Clôturé,58.1,2296.39,False,False,False,False,False,False
+INT-1473,P-117,2026-01-28,,En attente pièce,,2193.05,False,False,False,False,False,False
+INT-1474,P-118,2025-04-12,,En cours,,2741.05,False,False,False,False,False,False
+INT-1475,P-137,2025-12-01,,Clôturé,43.1,5965.34,False,True,False,False,False,True
+INT-1476,P-104,2025-02-05,2025-05-17,Clôturé,53.6,3594.69,False,False,False,False,False,False
+INT-1477,P-133,2025-11-15,2025-11-19,Clôturé,18.9,8010.24,False,False,False,False,False,False
+INT-1478,P-124,2026-09-22,,En cours,,2072.01,False,False,False,False,False,False
+INT-1479,P-109,2026-05-05,,En attente pièce,,1513.78,False,False,False,False,False,False
+INT-1480,P-139,2026-01-18,,Clôturé,69.4,7780.57,False,True,False,False,False,True
+INT-1481,P-992,2025-11-09,,Clôturé,111.1,925.43,True,True,False,False,False,True
+INT-1482,P-129,2026-06-25,2026-07-07,Clôturé,33.3,4904.39,False,False,False,False,False,False
+INT-1483,P-104,2026-07-15,,En attente pièce,,7698.83,False,False,False,False,False,False
+INT-1484,P-113,2026-10-08,,En cours,,4677.45,False,False,False,False,False,False
+INT-1485,P-111,2025-02-12,,En cours,,7299.51,False,False,False,False,False,False
+INT-1486,P-129,2025-04-30,2025-07-05,Clôturé,35.1,4282.83,False,False,False,False,False,False
+INT-1487,P-133,2026-02-04,2026-04-04,Clôturé,8.2,4484.29,False,False,False,False,False,False
+INT-1488,P-130,2026-01-08,2026-03-08,Clôturé,8.9,5800.33,False,False,False,False,False,False
+INT-1489,P-120,2025-01-23,2025-05-02,Clôturé,44.1,274.88,False,False,False,False,False,False
+INT-1490,P-114,2026-08-16,,En cours,,,False,False,False,True,False,True
+INT-1491,P-128,2025-12-19,,En cours,,6028.18,False,False,False,False,False,False
+INT-1492,P-135,2025-03-03,,En attente pièce,,7960.31,False,False,False,False,False,False
+INT-1493,P-105,2026-04-29,,En attente pièce,,511.81,False,False,False,False,False,False
+INT-1494,P-127,2025-04-07,2025-09-07,Clôturé,25.9,8321.25,False,False,False,False,False,False
+INT-1495,P-127,2026-01-19,,En cours,,8441.07,False,False,True,False,True,True
+INT-1496,P-125,2026-05-04,,En attente pièce,,7424.37,False,False,False,False,False,False
+INT-1497,P-125,2026-01-20,,En cours,,912.06,False,False,False,False,False,False
+INT-1498,P-135,2025-05-17,2025-05-29,Clôturé,35.0,8440.99,False,False,False,False,False,False
+INT-1499,P-126,2026-06-26,,Clôturé,25.2,2087.19,False,True,False,False,False,True
+INT-1500,P-101,2025-01-24,2025-03-02,Clôturé,41.2,6182.53,False,False,False,False,False,False

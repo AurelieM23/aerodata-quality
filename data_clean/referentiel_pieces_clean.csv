@@ -1,0 +1,41 @@
+id_piece,designation,famille_moteur,criticite,date_mise_en_service,flag_criticite_manquante
+P-101,Composant_Compresseur_1,Compresseur,Majeure,2021-02-08,False
+P-102,Composant_Chambre_Combustion_2,Chambre_Combustion,Mineure,2018-08-17,False
+P-103,Composant_Boite_Relais_3,Boite_Relais,Majeure,2018-02-21,False
+P-104,Composant_Turbine_4,Turbine,Non Renseigné,2022-02-27,True
+P-105,Composant_Compresseur_5,Compresseur,Critique,2019-07-18,False
+P-106,Composant_Chambre_Combustion_6,Chambre_Combustion,Critique,2019-05-17,False
+P-107,Composant_Boite_Relais_7,Boite_Relais,Critique,2019-03-04,False
+P-108,Composant_Turbine_8,Turbine,Mineure,2018-10-13,False
+P-109,Composant_Compresseur_9,Compresseur,Majeure,2022-02-17,False
+P-110,Composant_Chambre_Combustion_10,Chambre_Combustion,Majeure,2018-07-29,False
+P-111,Composant_Boite_Relais_11,Boite_Relais,Critique,2021-10-17,False
+P-112,Composant_Turbine_12,Turbine,Mineure,2022-02-25,False
+P-113,Composant_Compresseur_13,Compresseur,Mineure,2023-02-01,False
+P-114,Composant_Chambre_Combustion_14,Chambre_Combustion,Critique,2021-01-21,False
+P-115,Composant_Boite_Relais_15,Boite_Relais,Critique,2018-06-28,False
+P-116,Composant_Turbine_16,Turbine,Critique,2021-04-24,False
+P-117,Composant_Compresseur_17,Compresseur,Majeure,2020-05-14,False
+P-118,Composant_Chambre_Combustion_18,Chambre_Combustion,Non Renseigné,2018-07-03,True
+P-119,Composant_Boite_Relais_19,Boite_Relais,Majeure,2018-03-03,False
+P-120,Composant_Turbine_20,Turbine,Critique,2018-11-07,False
+P-121,Composant_Compresseur_21,Compresseur,Majeure,2019-03-24,False
+P-122,Composant_Chambre_Combustion_22,Chambre_Combustion,Critique,2019-04-22,False
+P-123,Composant_Boite_Relais_23,Boite_Relais,Critique,2020-10-31,False
+P-124,Composant_Turbine_24,Turbine,Majeure,2021-05-17,False
+P-125,Composant_Compresseur_25,Compresseur,Majeure,2018-02-24,False
+P-126,Composant_Chambre_Combustion_26,Chambre_Combustion,Mineure,2021-02-23,False
+P-127,Composant_Boite_Relais_27,Boite_Relais,Critique,2019-12-02,False
+P-128,Composant_Turbine_28,Turbine,Majeure,2022-06-01,False
+P-129,Composant_Compresseur_29,Compresseur,Majeure,2021-08-23,False
+P-130,Composant_Chambre_Combustion_30,Chambre_Combustion,Non Renseigné,2021-07-12,True
+P-131,Composant_Boite_Relais_31,Boite_Relais,Majeure,2021-01-21,False
+P-132,Composant_Turbine_32,Turbine,Critique,2020-09-05,False
+P-133,Composant_Compresseur_33,Compresseur,Critique,2019-03-28,False
+P-134,Composant_Chambre_Combustion_34,Chambre_Combustion,Mineure,2020-08-07,False
+P-135,Composant_Boite_Relais_35,Boite_Relais,Mineure,2021-04-21,False
+P-136,Composant_Turbine_36,Turbine,Mineure,2019-07-24,False
+P-137,Composant_Compresseur_37,Compresseur,Majeure,2022-07-16,False
+P-138,Composant_Chambre_Combustion_38,Chambre_Combustion,Critique,2022-11-16,False
+P-139,Composant_Boite_Relais_39,Boite_Relais,Majeure,2018-01-14,False
+P-140,Composant_Turbine_40,Turbine,Majeure,2022-04-04,False
