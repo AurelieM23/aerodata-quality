@@ -1,0 +1,5 @@
+Ordre,Etape,Montant_EUR,Type
+1,Coût brut initial,9179529.22,Total
+2,Impact doublons (8),-36509.11,Ecart
+3,Impact coûts aberrants (7),-6999993.0,Ecart
+4,Coût fiabilisé final,2143027.11,Total
