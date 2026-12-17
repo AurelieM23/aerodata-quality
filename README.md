@@ -53,9 +53,16 @@ En sortie du pipeline Python, **5 fichiers CSV** sont générés dans `data_clea
 
 ### Structure du rapport (4 pages)
 1. **`01. Executive & Impact Financier` :** Vue Direction présentant les scores de conformité par service, le graphique en cascade (*Waterfall*) retraçant le passage de `9,18 M€` à `2,14 M€` (correction de biais de mesure) et l'alerte critique sur la pièce `P-104`.
+![Page 1 — Executive & Impact Financier](powerbi/sreenshots/areodataquality_powerbi_01_Executive_Impact_Financier.png)
+
 2. **`02. Data Quality & Complétude` :** Suivi des anomalies par type, matrice *Service × Anomalie*, taux de complétude post-nettoyage et tableau d'action des tickets Support à corriger.
+![Page 2 — Data Quality & Complétude](powerbi/sreenshots/areodataquality_powerbi_02_Data_Quality_Completude.png)
+
 3. **`03. Pilotage Opérationnel Support & Méthodes` :** Coûts fiabilisés par famille moteur et criticité, évolution mensuelle des tickets ouverts vs clôturés et des délais de résolution, et performance qualité par atelier (taux de conformité et taux de rebut moyen).
+![Page 3 — Pilotage Opérationnel](powerbi/sreenshots/areodataquality_powerbi_03_Pilotage_Opérationnel_Support_Méthodes.png)
+
 4. **`04. Gouvernance & Plan d'Actions` :** Feuille de route des actions curatives et préventives par *Data Owner* (Support & Bureau d'Études), incluant le suivi des 3 pièces sans criticité.
+![Page 4 — Gouvernance & Plan d'Actions](powerbi/sreenshots/areodataquality_powerbi_04_Gouvernance_Plan_Actions.png)
 
 ---
 
@@ -73,7 +80,11 @@ aerodata-quality/
 ├── notebooks/
 │   └── generateur_data.ipynb   # Script de génération du jeu de données synthétique (version notebook)
 │   └── pipeline_qualite.ipynb  # Audit complet, règles de gouvernance et graphiques
-├── powerbi/                # Rapport Power BI (.pbix) et captures d'écran
+├── powerbi/                    # Rapport Power BI (.pbix) et captures d'écran
+│   ├── sreenshots/                    # Captures d'écran des 4 pages du rapport
+│   ├── cahier_des_charges.md          # Cahier des charges du dashboard
+│   ├── dashboard_areodataquality.pbix # Rapport Power Bi complet
+│   ├── lien_acces_dashboard.txt       # url du rapport
 ├── sql/
 │   └── queries.sql         # Requêtes d'audit initial (BigQuery)
 ├── gen_data.py             # Script de génération du jeu de données synthétique
